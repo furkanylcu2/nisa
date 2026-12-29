@@ -1,0 +1,245 @@
+<!doctype html>
+<html lang="tr">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Nisa’ya ✧ Kaybettim Yirmilerimde</title>
+<meta name="theme-color" content="#0b0a0d">
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:radial-gradient(ellipse at 50% 40%,#302534,#09090c 68%);color:#f8ebd9;display:grid;place-items:center;min-height:100vh;min-height:100svh}
+main{width:min(100%,max(330px,51svh),570px);background:#0c0b10;container-type:inline-size;overflow:hidden;box-shadow:0 0 110px #0009}
+section{position:relative;cursor:pointer}
+video{display:block;width:100%;mask-image:linear-gradient(transparent,#000 25%,#000 83%,transparent)}
+header{position:absolute;top:4cqw;width:100%;text-align:center;pointer-events:none;text-shadow:0 2px 12px #000}
+h1{font:italic 13cqw Georgia,serif;letter-spacing:-.06em;margin:0 0 1cqw}
+h1:before,h1:after{content:'✧';font:5cqw Georgia;color:#edc58c;vertical-align:middle;margin:0 4cqw}
+small{font:2.4cqw monospace;letter-spacing:.31em;color:#e3c29c}
+article{position:relative;margin:-8cqw 5cqw 0;border:1px solid #ffffff15;border-radius:3cqw;overflow:hidden;background:#131219;font:3.15cqw Consolas,monospace}
+nav{display:flex;align-items:center;background:#1e1c25;padding:2.3cqw 3cqw;color:#d6cada;font-size:2.8cqw;gap:3cqw}
+i{width:2cqw;height:2cqw;border-radius:50%;background:#f38a80;box-shadow:3.4cqw 0 #efc378,6.8cqw 0 #94cfab;margin-right:7cqw}
+#state{margin-left:auto;color:#a9d7be}
+#lines{padding:1.7cqw 0}
+.line{height:5.6cqw;line-height:5.6cqw;white-space:pre;color:#c0b0d9}
+b{display:inline-block;text-align:right;width:7cqw;margin-right:3cqw;color:#81798f;font-weight:400}
+.active{background:#2a2538;color:#f3d09e;box-shadow:inset 2px 0 #d6bcfa}
+.active:after{content:'▏';animation:blink 1.2s infinite}
+@keyframes blink{50%{opacity:0}}
+footer{padding:4cqw 6cqw 4cqw}
+.row{display:flex;align-items:center;gap:3cqw}
+h2{font:5.45cqw Georgia;margin:0 0 1cqw;letter-spacing:-.03em}
+span{font:3.4cqw system-ui;color:#c6b9cf}
+button{cursor:pointer;border:0;background:none;color:#e4d6f9;padding:0;width:10cqw;height:12cqw;display:grid;place-items:center}
+#reset{margin-left:auto}
+#play{background:#e0cbfa;color:#201929;width:13cqw;height:13cqw;border-radius:50%}
+svg{width:6cqw;fill:currentColor}
+input{appearance:none;width:100%;margin:3cqw 0 0;cursor:pointer;height:5cqw;background:linear-gradient(to right,#d7bcf3 var(--p,0%),#393440 0) center/100% 3px no-repeat}
+input::-webkit-slider-thumb{appearance:none;background:#e3d2fa;border-radius:50%;width:2.5cqw;height:2.5cqw}
+aside{display:flex;justify-content:space-between;color:#b9afc6;font:2.8cqw monospace}
+@media(prefers-reduced-motion:reduce){.active:after{animation:none}}
+</style>
+<style>
+header{width:68%;top:7cqw}
+small{letter-spacing:.2em}
+#portrait{position:absolute;right:7%;top:7.5%;width:22%;height:auto;aspect-ratio:1;transform:rotate(1.8deg);background:repeating-linear-gradient(4deg,#573624,#77492f 2px,#67402c 4px);padding:1.65cqw;border:.42cqw outset #8b5d39;box-shadow:0 1.2cqw 2cqw #000c,inset 0 0 0 .4cqw #30180d,inset 0 0 0 .58cqw #bb8851;transition:filter 2s,transform .3s}
+#portrait:hover,#portrait:focus-visible{transform:scale(1.06)}
+.print{display:block;overflow:hidden;position:relative;width:100%;aspect-ratio:1;box-shadow:0 0 0 .35cqw #361c10,0 0 0 .55cqw #c39963}
+.print img{width:149%;position:absolute;top:-22%;left:-24.5%}
+#portrait .print:after{content:"";position:absolute;inset:0;background:linear-gradient(130deg,#fff2,transparent 35%,#38180730 75%,#ffd17e55);box-shadow:inset 0 0 2cqw #221002bd}
+#portrait{filter:brightness(.83) saturate(.78)}
+#orchid{position:absolute;left:50%;width:24%;top:19.2%;pointer-events:none;filter:brightness(.86) drop-shadow(-3px 3px 2px #0009);transition:filter 2s}
+.winter #portrait,.winter #orchid{filter:brightness(.76) saturate(.48) hue-rotate(12deg)}
+.autumn #portrait,.autumn #orchid{filter:sepia(.28) brightness(.95)}
+dialog{width:min(86vw,420px,65svh);padding:14px 14px 22px;border:1px solid #d7b98a;background:#201815;color:#ffecd0;text-align:center;font:italic 21px Georgia;box-shadow:0 15px 60px #0009;transform:rotate(-1deg)}
+dialog::backdrop{background:#08060bd9;backdrop-filter:blur(6px)}
+dialog button{position:absolute;right:19px;top:19px;background:#140d0bbb;color:white;border-radius:50%;width:38px;height:38px;font:25px Arial}
+dialog p{margin:20px 0 0}
+</style>
+<style>
+#decor{position:absolute;inset:0;width:100%;pointer-events:none}
+#orchid{left:.65%;width:32%;top:17.15%;filter:brightness(.95) drop-shadow(-2px 3px 3px #000b)}
+header{left:8%;top:4.8cqw;width:60%}
+small{letter-spacing:.13em;font-size:2.28cqw}
+#lamp{transition:filter 2s}
+.winter #lamp{filter:saturate(.27) brightness(.98)}
+.autumn #lamp{filter:saturate(1.45)}
+</style><style>
+#orchid{left:-.3%;top:15.3%;width:28.5%;filter:brightness(.86) saturate(.86) drop-shadow(-4px 3px 2px #0009)}
+header{left:10%;top:4cqw}
+header small{display:block;margin-left:7cqw}
+#stems{transform-origin:75px 118px;animation:sway 7s ease-in-out infinite alternate;animation-play-state:paused}
+.playing #stems{animation-play-state:running}
+@keyframes sway{from{transform:rotate(-.9deg)}to{transform:rotate(1.3deg)}}
+@media(prefers-reduced-motion:reduce){#stems{animation:none}}
+.line{font-size:3.25cqw;height:7.4cqw;line-height:7.4cqw;color:#9e94ac}
+.line span{font:inherit;color:inherit}
+.line.active{color:#ede0f8}
+.line.active span.lit{color:#ffcf8f;text-shadow:0 0 8px #ffbc6b55}
+.line.active:after{content:none}
+</style><main>
+<section>
+<video muted playsinline loop preload="none" poster="bahar.jpg" src="mevsimler.mp4"></video>
+
+<svg id="decor" viewBox="0 0 576 752" aria-hidden="true">
+<defs>
+<linearGradient id="wall" x2="0" y2="1"><stop stop-color="#0c0b0e" stop-opacity="0"/><stop offset=".21" stop-color="#0c0b0e"/><stop offset=".73" stop-color="#0d0b0b"/><stop offset="1" stop-color="#090809"/></linearGradient>
+<pattern id="grain" width="14" height="32" patternUnits="userSpaceOnUse"><path stroke="#956645" opacity=".09" d="M1 0v32M5 3v22M9 8v20"/></pattern>
+<linearGradient id="brass"><stop stop-color="#562d17"/><stop offset=".28" stop-color="#ffc977"/><stop offset=".52" stop-color="#b47639"/><stop offset=".8" stop-color="#663517"/><stop offset="1" stop-color="#daad58"/></linearGradient>
+<linearGradient id="fold"><stop stop-color="#a26634"/><stop offset=".23" stop-color="#e0ac68"/><stop offset=".84" stop-color="#fff2bc"/><stop offset="1" stop-color="#dea558"/></linearGradient>
+<radialGradient id="light"><stop stop-color="#fff8c8"/><stop offset=".35" stop-color="#ffcc71" stop-opacity=".55"/><stop offset="1" stop-color="#f2983b" stop-opacity="0"/></radialGradient>
+</defs>
+<path fill="url(#wall)" id="back" d="M0 91H159V260L130 310L123 326L80 353H0Z"/>
+<use href="#back" style="fill:url(#grain)" opacity=".14"/>
+<defs>
+<linearGradient id="wood"><stop stop-color="#281817"/><stop offset=".3" stop-color="#59311e"/><stop offset=".8" stop-color="#71452a"/><stop offset="1" stop-color="#3c241a"/></linearGradient>
+<radialGradient id="pool"><stop stop-color="#b27a40" stop-opacity=".4"/><stop offset="1" stop-color="#69442d" stop-opacity="0"/></radialGradient>
+</defs>
+<ellipse cx="78" cy="295" rx="80" ry="30" fill="url(#pool)"/>
+<ellipse cx="73" cy="307" rx="61" ry="9" fill="#040305" opacity=".8"/>
+<path fill="url(#wood)" d="M25 292H137V301Q132 311 81 311T25 301Z"/>
+<ellipse cx="81" cy="292" rx="56" ry="11" fill="#4b3124" stroke="#8e6543"/>
+<ellipse cx="81" cy="292" rx="50" ry="9" fill="#38221a" stroke="#221610"/>
+<path d="M26 297Q36 314 135 300" fill="none" stroke="#c59859" opacity=".5"/>
+<ellipse cx="77" cy="293" rx="40" ry="7" fill="#100b09"/>
+<g id="lamp">
+<ellipse fill="url(#light)" cx="493" cy="253" rx="103" ry="108" opacity=".64"/>
+<ellipse fill="#2e1c13" cx="493" cy="311" rx="37" ry="8"/>
+<ellipse fill="url(#brass)" cx="493" cy="308" rx="33" ry="7"/>
+<path fill="url(#brass)" d="M489 255H497V290Q497 301 519 306Q493 312 467 306Q489 301 489 290Z"/>
+<path stroke="#ebc784" stroke-width="1.4" d="M528 272V297"/>
+<circle fill="#f5ce86" cx="528" cy="298" r="3"/>
+<circle fill="url(#brass)" cx="493" cy="208" r="5"/>
+<path fill="url(#fold)" d="M460 213h4.125L447.5 277H441Z"/><path fill="url(#fold)" d="M464.125 213h4.125L454 277H447.5Z"/><path fill="url(#fold)" d="M468.25 213h4.125L460.5 277H454Z"/><path fill="url(#fold)" d="M472.375 213h4.125L467 277H460.5Z"/><path fill="url(#fold)" d="M476.5 213h4.125L473.5 277H467Z"/><path fill="url(#fold)" d="M480.625 213h4.125L480 277H473.5Z"/><path fill="url(#fold)" d="M484.75 213h4.125L486.5 277H480Z"/><path fill="url(#fold)" d="M488.875 213h4.125L493 277H486.5Z"/><path fill="url(#fold)" d="M493 213h4.125L499.5 277H493Z"/><path fill="url(#fold)" d="M497.125 213h4.125L506 277H499.5Z"/><path fill="url(#fold)" d="M501.25 213h4.125L512.5 277H506Z"/><path fill="url(#fold)" d="M505.375 213h4.125L519 277H512.5Z"/><path fill="url(#fold)" d="M509.5 213h4.125L525.5 277H519Z"/><path fill="url(#fold)" d="M513.625 213h4.125L532 277H525.5Z"/><path fill="url(#fold)" d="M517.75 213h4.125L538.5 277H532Z"/><path fill="url(#fold)" d="M521.875 213h4.125L545 277H538.5Z"/>
+<ellipse cx="493" cy="277" rx="52" ry="5" fill="#ffe7a7" stroke="#a56732" stroke-width="2"/>
+<ellipse cx="493" cy="213" rx="33" ry="3" fill="#b88144" stroke="#f4c586"/>
+<ellipse fill="url(#light)" cx="493" cy="268" rx="64" ry="54" opacity=".83"/>
+</g></svg>
+<header><h1>Nisa’ya</h1><small>DÖRT MEVSİM • TEK ŞARKI</small></header>
+<button id="portrait" aria-label="Nisa’nın fotoğrafını büyüt" aria-haspopup="dialog"><span class="print"><img src="nisa.jpg" alt="Nisa"></span></button>
+<svg id="orchid" viewBox="0 0 138 158" role="img" aria-label="Doğum günü hediyen, mavi saksıda pembe beyaz orkide">
+<defs>
+<linearGradient id="petal" x2=".3" y2="1"><stop stop-color="#fff4e6"/><stop offset=".65" stop-color="#e6c7bf"/><stop offset="1" stop-color="#99717d"/></linearGradient>
+<linearGradient id="rib"><stop stop-color="#293653"/><stop offset=".48" stop-color="#6f84a7"/><stop offset=".52" stop-color="#9aacc9"/><stop offset="1" stop-color="#586d8e"/></linearGradient>
+<linearGradient id="leaf" x2=".3" y2="1"><stop stop-color="#488264"/><stop offset=".41" stop-color="#1b5441"/><stop offset=".5" stop-color="#103a32"/><stop offset="1" stop-color="#092520"/></linearGradient>
+<g id="flower" fill="url(#petal)" stroke="#6b364a" stroke-width=".45">
+<path d="M0 0Q-9-8 0-14Q8-11 3-1L11 9Q4 11 0 4Q-5 12-10 10L-4 0Z"/>
+<path d="M0 1C-4-15-15-11-15-3Q-15 6-2 4Z M0 1C6-16 16-10 15-2Q14 6 1 4Z"/>
+<path d="M-13-4Q-10-11-4-5M5-5Q11-12 14-4" fill="none" stroke="#fffcec" stroke-width="1.2"/>
+<path fill="#b53671" d="M-5-4L0-1L4-5L5 2L2 3L1 7H-2L-3 3L-6 2Z"/>
+<path fill="#ff9dcb" d="M-4 2L0 3L4 2L1 7H-2Z"/>
+<circle cy="-1" r="1.8" fill="#fff2c2"/>
+</g>
+</defs>
+<ellipse cx="75" cy="150" rx="32" ry="5" fill="#080609" opacity=".8"/>
+<g id="stems"><g fill="none" stroke="#12251c" stroke-width="3">
+<path d="M69 126V34M78 126V23"/>
+<path stroke="#335837" d="M74 129V66Q72 2 9 29M77 127Q89 55 71 9M74 109Q82 23 124 32M76 114Q114 92 119 57"/>
+<path stroke="#78a36e" stroke-width="1" d="M73 94V56Q63 9 17 26M79 81L86 53L101 35L123 31"/>
+</g>
+<g fill="url(#leaf)" stroke="#092f22">
+<path d="M72 126L19 104L9 95L32 95L58 109Z M74 122Q48 83 19 84Q39 96 49 95Z"/>
+<path d="M76 124L96 101L116 91L135 91L129 99L108 103Z M76 122Q111 92 111 132L101 127L99 117Z"/>
+</g>
+<path fill="#689474" d="M10 95H33L58 109L30 98Z M88 111L116 91H135L114 95Z"/>
+<use href="#flower" transform="translate(24 37) rotate(-13)"/>
+<use href="#flower" transform="translate(48 44) rotate(16) scale(.91)"/>
+<use href="#flower" transform="translate(74 24) rotate(-12)"/>
+<use href="#flower" transform="translate(91 45) rotate(21) scale(.94)"/>
+<use href="#flower" transform="translate(66 65) rotate(6)"/>
+<use href="#flower" transform="translate(97 82) rotate(15) scale(.96)"/>
+<use href="#flower" transform="translate(51 20) scale(.32)"/>
+<use href="#flower" transform="translate(114 30) scale(.31)"/>
+</g><path fill="#092f27" stroke="#215843" d="M75 119Q43 90 19 112L47 109Z"/>
+<path fill="none" stroke="#c7b482" stroke-width="2.6" d="M68 118Q51 114 48 121L43 128M82 117Q101 113 106 119"/>
+<ellipse cx="75" cy="117" rx="22" ry="2" fill="#674234"/>
+<path fill="#283348" d="M52 117H97.5V149L92 152H57L52 149Z"/>
+<g transform="translate(52 0)" opacity="0.55"><path fill="url(#rib)" d="M0 117H6.5V150L3.25 152L0 150Z"/><path fill="#ccd9ea" d="M0 117H6.5L3.25 120Z"/><path stroke="#202939" stroke-width=".45" d="M0 134H6.5M0 147H6.5"/></g><g transform="translate(58.5 0)" opacity="0.6900000000000001"><path fill="url(#rib)" d="M0 117H6.5V150L3.25 152L0 150Z"/><path fill="#ccd9ea" d="M0 117H6.5L3.25 120Z"/><path stroke="#202939" stroke-width=".45" d="M0 134H6.5M0 147H6.5"/></g><g transform="translate(65 0)" opacity="0.8300000000000001"><path fill="url(#rib)" d="M0 117H6.5V150L3.25 152L0 150Z"/><path fill="#ccd9ea" d="M0 117H6.5L3.25 120Z"/><path stroke="#202939" stroke-width=".45" d="M0 134H6.5M0 147H6.5"/></g><g transform="translate(71.5 0)" opacity="0.9700000000000001"><path fill="url(#rib)" d="M0 117H6.5V150L3.25 152L0 150Z"/><path fill="#ccd9ea" d="M0 117H6.5L3.25 120Z"/><path stroke="#202939" stroke-width=".45" d="M0 134H6.5M0 147H6.5"/></g><g transform="translate(78 0)" opacity="0.8300000000000001"><path fill="url(#rib)" d="M0 117H6.5V150L3.25 152L0 150Z"/><path fill="#ccd9ea" d="M0 117H6.5L3.25 120Z"/><path stroke="#202939" stroke-width=".45" d="M0 134H6.5M0 147H6.5"/></g><g transform="translate(84.5 0)" opacity="0.6900000000000001"><path fill="url(#rib)" d="M0 117H6.5V150L3.25 152L0 150Z"/><path fill="#ccd9ea" d="M0 117H6.5L3.25 120Z"/><path stroke="#202939" stroke-width=".45" d="M0 134H6.5M0 147H6.5"/></g><g transform="translate(91 0)" opacity="0.55"><path fill="url(#rib)" d="M0 117H6.5V150L3.25 152L0 150Z"/><path fill="#ccd9ea" d="M0 117H6.5L3.25 120Z"/><path stroke="#202939" stroke-width=".45" d="M0 134H6.5M0 147H6.5"/></g>
+<path fill="#d789ae" d="M38 21a2 2 0 1 0 4 0a2 2 0 1 0-4 0M111 72a2 2 0 1 0 4 0a2 2 0 1 0-4 0"/>
+</svg>
+</section>
+<article>
+<nav><i></i>nisa.py <div id="state">hazır</div></nav>
+<div id="lines"></div>
+</article>
+<footer>
+<div class="row">
+<div><h2>Kaybettim Yirmilerimde</h2><span>Sena Gül</span></div>
+<button id="reset" aria-label="Başa sar"><svg viewBox="0 0 24 24"><path d="M11 2 5 7l6 5V8a6 6 0 1 1-5 6H3a9 9 0 1 0 8-9Z"/></svg></button>
+<button id="play" aria-label="Oynat"><svg viewBox="0 0 24 24"><path id="symbol" d="M6 3v18l15-9Z"/></svg></button>
+</div>
+<input type="range" aria-label="Süre" value="0" step=".1" max="48.6">
+<aside><time>0:00</time><output>–:––</output></aside>
+</footer>
+<audio preload="metadata" src="sarki.mp3"></audio>
+</main>
+<script>
+const q=s=>document.querySelector(s),v=q('video'),a=q('audio'),bar=q('input');
+const lyrics=[[[1.32,2.86,"Dünya"],[3.66,4.32,"adil"],[4.4,4.58,"bir"],[4.62,5.36,"yer"],[5.44,5.86,"değil,"]],[[7.02,8.78,"anladım."]],[[10.16,12.52,"Yenildim"],[12.62,13.3,"her"],[13.38,13.74,"gün,"]],[[13.84,14.68,"oysa"],[14.74,15.24,"hiç"],[15.78,17.66,"savaşmadım."]],[[19.4,20.66,"Geçti"],[21.64,22.3,"yıllar,"]],[[22.4,22.68,"ben"],[22.74,23.54,"hep"],[23.6,24.18,"aynı"],[24.82,25.22,"güne"],[25.98,27.92,"uyandım."]],[[28.42,29.2,"Ah,"],[29.28,30.58,"nasıl"],[30.64,30.98,"bu"],[31.2,32.06,"yaşımda"],[32.119,33.76,"yaşlandım?"]],[[37.2,38.6,"Bir"],[38.66,40.68,"umut"],[40.78,41.98,"vardı"],[42.02,42.8,"içimde."]],[[46.34,49.74,"Kaybettim"],[49.8,51.66,"yirmilerimde."]],[[55.23,56.34,"\"Her"],[56.44,57.6,"şey"],[57.66,57.86,"ne"],[58.52,59.44,"güzel.\""],[59.5,60.6,"diyeceğime."]],[[64.379,67.38,"Kayboldum"],[67.76,69.8,"yirmilerimde."]],[[73.34,74.76,"Farkında"],[75.44,76.3,"değilken"],[76.34,77.32,"hiçbir"],[77.46,77.98,"şeyin,"]],[[78.8,79.8,"iyiydim"],[79.86,80.44,"öyle."]],[[82.4,84.48,"Yaptım,"],[84.6,85.3,"yıktım"],[85.38,86.42,"tekrar"],[86.5,87.3,"tekrar"]],[[87.64,88.66,"kumdan"],[88.78,89.3,"kale."]],[[91.2,92.24,"Neden"],[92.3,93.44,"biter"],[93.6,93.96,"tüm"],[94.02,95.56,"ninniler"]],[[95.56,96.04,"\"Uyu,"],[96.8,97.6,"büyü.\""],[97.9,98.32,"diye?"]],[[100.22,101.4,"Hevesli"],[101.48,101.68,"mi"],[102.3,103.12,"insan"],[103.18,104.1,"yavaşça"],[104.2,104.86,"ölmeye?"]],[[109.2,110.6,"Bir"],[110.64,112.68,"umut"],[112.78,113.84,"vardı"],[113.94,114.8,"içimde."]],[[118.34,121.74,"Kaybettim"],[121.8,123.66,"yirmilerimde."]],[[127.23,128.32,"\"Her"],[128.44,129.58,"şey"],[129.66,130.44,"ne"],[130.52,131.44,"güzel.\""],[131.5,132.62,"diyeceğime."]],[[136.38,139.34,"Kayboldum"],[139.8,141.78,"yirmilerimde."]],[[145.42,146.22,"En"],[146.28,148.24,"güzel"],[148.74,150.12,"yaşlarımda."]],[[150.1,152.66,"Kaybettim"],[152.7,154.42,"yirmilerimde."]],[[154.42,155.54,"Gülüşlerimi,"],[157.34,159.12,"gözyaşlarımı."]],[[159.1,161.66,"Kaybettim"],[161.7,163.36,"yirmilerimde."]],[[163.38,164.54,"Dostlarımı,"],[166.38,166.76,"ilk"],[166.86,167.92,"aşklarımı."]],[[168.1,170.65,"Kaybettim"],[170.65,172.15,"yirmilerimde."]],[[172.18,173.9,"Unuttum"],[173.92,174.42,"niye"],[176.1,177.04,"yaşadığımı."]],[[181.2,182.56,"Bir"],[182.66,184.74,"umut"],[184.82,185.96,"vardı"],[186.04,186.84,"içimde."]],[[190.4,193.74,"Kaybettim"],[193.8,195.66,"yirmilerimde."]],[[199.36,200.3,"\"Her"],[200.5,201.52,"şey"],[201.68,201.74,"ne"],[202.54,203.42,"güzel.\""],[203.52,204.42,"diyeceğime."]],[[208.42,211.7,"Kayboldum"],[211.74,213.74,"yirmilerimde."]],[[217.44,220.36,"Kayboldum"],[220.82,222.74,"yirmilerimde."]]];
+let silent=false,running=false,prev='',message='';
+let elapsed=0,base=0;
+function duration(){return silent?222.74:a.duration}
+function pos(){return silent?Math.min(222.74,elapsed+(running?(performance.now()-base)/1000:0)):a.currentTime}
+function clock(t){return isFinite(t)?Math.floor(t/60)+':'+String(Math.floor(t%60)).padStart(2,'0'):'–:––'}
+function draw(){
+ const t=pos(),d=duration();
+ const idx=lyrics.findLastIndex(row=>row[0][0]<=t);
+ const key=String(idx);
+ if(key!==prev){
+ prev=key;
+ q('#lines').replaceChildren(...[-1,0,1].map(offset=>{
+ const i=idx+offset,el=document.createElement('div'),b=document.createElement('b');
+ el.className='line'+(offset===0?' active':'');
+ b.textContent=i>=0&&lyrics[i]?String(i+1).padStart(2,'0'):'';
+ el.append(b);
+ if(lyrics[i])for(const [start,end,word] of lyrics[i]){
+ const span=document.createElement('span');span.textContent=word+' ';span.dataset.start=start;el.append(span)
+ }else if(i===-1)el.append('♫  Kaybettim Yirmilerimde');
+ else if(i===-2)el.append('# Nisa için');
+ else el.append('♡');
+ return el
+ }))
+ }
+ q('#lines').querySelectorAll('.active span').forEach(el=>el.classList.toggle('lit',t>=+el.dataset.start));
+ q('section').classList.toggle('playing',running);
+ bar.max=d||222.74;bar.value=t;bar.style.setProperty('--p',100*t/(d||48.6)+'%');
+ q('time').textContent=clock(t);q('output').textContent=clock(d);
+ q('#state').textContent=message||(silent?'sessiz önizleme':a.ended?'iyi ki varsın ♡':running?'● çalıyor':t?'duraklatıldı':'hazır');
+ q('#symbol').setAttribute('d',running?'M5 4h5v16H5zM14 4h5v16h-5z':'M6 3v18l15-9Z');
+ q('#play').setAttribute('aria-label',running?'Duraklat':'Oynat')
+}
+function preview(){if(!silent){base=performance.now();silent=true}draw()}
+a.onerror=preview;if(a.error)preview();
+function pause(){if(silent)elapsed=pos();running=false;a.pause();v.pause();draw()}
+function toggle(){
+ if(running)return pause();
+ message='';if(silent&&elapsed>=222.74){elapsed=0;v.currentTime=0}base=performance.now();running=true;
+ if(a.ended){a.currentTime=0;v.currentTime=0}else if(v.ended)v.currentTime=0;
+ v.play().catch(e=>{if(e.name!=='AbortError'){message='video açılamadı';draw()}});
+ if(!silent)a.play().catch(e=>{if(a.error)preview();else if(e.name!=='AbortError'){message='tekrar dokun';pause()}});
+ draw()
+}
+q('#play').onclick=q('section').onclick=toggle;
+function seek(t){if(!silent)a.currentTime=t;else{elapsed=t;base=performance.now()}v.currentTime=t%48.6;draw()}
+q('#reset').onclick=()=>seek(0);
+bar.oninput=()=>seek(+bar.value);
+a.onended=pause;v.onended=()=>{if(silent)pause()};
+a.onloadedmetadata=draw;
+a.ontimeupdate=()=>{if(running&&v.readyState>=2&&!v.seeking&&Math.abs(v.currentTime-a.currentTime%48.6)>.65)v.currentTime=a.currentTime%48.6;draw()};
+setInterval(()=>{if(!running)return;if(silent&&pos()>=222.74)return pause();
+ if(silent&&v.readyState>=2&&!v.seeking&&Math.abs(v.currentTime-pos()%48.6)>.6)v.currentTime=pos()%48.6;
+ draw()},70);
+draw()
+</script>
+<dialog aria-label="Nisa’ya bir not"><span class="print"><img src="nisa.jpg" alt="Nisa"></span><p>Doğum gününde sana bir orkide almıştım. Bu kez yanına dört mevsim sığdırdım. ♡</p><button aria-label="Kapat">×</button></dialog>
+<script>
+const photo=q('dialog');
+q('#portrait').onclick=e=>{e.stopPropagation();photo.showModal()};
+photo.onclick=()=>photo.close();
+v.addEventListener('timeupdate',()=>{
+ const t=v.currentTime;
+ q('section').classList.toggle('winter',t>=22&&t<33);
+ q('section').classList.toggle('autumn',t>=14&&t<22||t>=43)
+});
+</script>
+</html>
+
+
